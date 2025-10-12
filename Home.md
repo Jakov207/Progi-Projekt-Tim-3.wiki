@@ -1,4 +1,4 @@
-# Dokumentacija Projekta: 
+# Dokumentacija Projekta
 
 Dobrodošli na Wiki stranicu našeg projekta za kolegij Programsko inženjerstvo.
 
