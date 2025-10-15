@@ -21,8 +21,16 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 > * opis prve teme
 > * opis druge teme
 
+### 1. sastanak
+*   **Datum:** 12. listopada 2025.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić, J. Šestić, I. Tomas
+*   **Teme sastanka:**
+    > *   **Odabir voditelja i podjela uloga u timu**
+    > *   **Upoznavanje s alatima za rad**
+    > *   **Odabir načina rada:** odabran je Scrum framework koji će se pratiti pomoću Jire
+
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
+> Tablični/Gantt/Kanban prikaz*
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
 > * Uključuje akronime angažiranih članova tima
 > TODO: primjer
