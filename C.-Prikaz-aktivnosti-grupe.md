@@ -35,7 +35,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 *   **Teme sastanka:**
     > *   **Uređivanje WorkFlow-a (Jira)**
     > *   **Definiranje Funkcionalnih i Ostalih Zahtjeva**
-    > *   **Detaljna analiza zadatka i plan rada
+    > *   **Detaljna analiza zadatka i plan rada**
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz*
