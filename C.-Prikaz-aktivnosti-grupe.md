@@ -29,6 +29,14 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
     > *   **Upoznavanje s alatima za rad**
     > *   **Odabir načina rada:** odabran je Scrum framework koji će se pratiti pomoću Jire
 
+### 2. sastanak
+*   **Datum:** 18. listopada 2025.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić, J. Šestić, I. Tomas
+*   **Teme sastanka:**
+    > *   **Uređivanje WorkFlow-a (Jira)**
+    > *   **Definiranje Funkcionalnih i Ostalih Zahtjeva**
+    > *   **Detaljna analiza zadatka i plan rada
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz*
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
