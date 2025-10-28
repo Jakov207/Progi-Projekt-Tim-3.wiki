@@ -37,6 +37,13 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
     > *   **Definiranje Funkcionalnih i Ostalih Zahtjeva**
     > *   **Detaljna analiza zadatka i plan rada**
 
+### 3. sastanak
+*   **Datum:** 28. listopada 2025.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić, J. Šestić, I. Tomas
+*   **Teme sastanka:**
+    > *   **Započet je prvi Sprint**
+    > *   **Određen posao i dužnosti za tjedan**
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz*
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
