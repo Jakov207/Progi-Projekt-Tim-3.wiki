@@ -44,6 +44,21 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
     > *   **Započet je prvi Sprint**
     > *   **Određen posao i dužnosti za tjedan**
 
+### 4. sastanak
+*   **Datum:** 2. studeni 2025.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić, J. Šestić, I. Tomas
+*   **Teme sastanka:**
+    > *   **Sprint Review**
+    > *   **Raspravljanje o načinu rada i što treba poboljšati**
+
+### 5. sastanak
+*   **Datum:** 3. studeni 2025.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić, J. Šestić, I. Tomas
+*   **Teme sastanka:**
+    > *   **Sprint Planning**
+    > *   **Fokusiranje rada isključivo na registraciju i prijavu korisnika**
+    > *   **Integracija Git-a u rad pojedinih članova**
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz*
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
