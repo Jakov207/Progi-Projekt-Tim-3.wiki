@@ -59,6 +59,14 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
     > *   **Fokusiranje rada isključivo na registraciju i prijavu korisnika**
     > *   **Integracija Git-a u rad pojedinih članova**
 
+### 6. sastanak
+*   **Datum:** 8. prosinac 2025.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić, J. Šestić, I. Tomas
+*   **Teme sastanka:**
+    > *   **Dogovori oko dovršavanja funkcionalnosti registracije i prijave**
+    > *   **Realociranje radne snage u frontend**
+    > *   **Striktno praćenje rokova za rad**
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz*
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
