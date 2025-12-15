@@ -67,6 +67,14 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
     > *   **Realociranje radne snage u frontend**
     > *   **Striktno praćenje rokova za rad**
 
+### 7. sastanak
+*   **Datum:** 15. prosinca 2025.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, M. Grgurić, J. Šestić
+*   **Teme sastanka:**
+    > *   **Napravljen novi okvir praćenja napretka (Google Sheets)**
+    > *   **Definirani striktni rokovi za predaju zadatka svakog pojeding člana**
+
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz*
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
