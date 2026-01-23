@@ -83,7 +83,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 # Tablica aktivnosti
 
-| Aktivnost                               | Član 1 | Član 2 | Član 3 | Član 4 | Član 5 | Član 6 |
+| Aktivnost                               | Jakov Mršić | Član 2 | Član 3 | Član 4 | Član 5 | Član 6 |
 |----------------------------------------|:------:|:------:|:------:|:------:|:------:|:------:|
 | Upravljanje projektom                  |        |        |        |        |        |        |
 | Opis projektnog zadatka                |        |        |        |        |        |        |
