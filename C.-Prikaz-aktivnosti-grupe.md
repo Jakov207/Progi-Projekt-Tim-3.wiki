@@ -117,8 +117,12 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+## Zaključno
+
+Tijekom razvoja projektnog zadatka tim se susreo s nizom izazova, prvenstveno vezanih uz vremenska ograničenja, koordinaciju rada unutar tima te tehničku složenost sustava. Paralelni razvoj frontend i backend dijela zahtijevao je dodatno usklađivanje i jasnu komunikaciju među članovima tima kako bi se izbjegli problemi s integracijom.
+
+Tehnički izazovi uključivali su konfiguraciju autentikacije, povezivanje aplikacije s bazom podataka u produkcijskom okruženju te razmještaj sustava na AWS infrastrukturu. Navedeni izazovi rješavani su postupnim razlaganjem problema, korištenjem službene dokumentacije te timskom suradnjom.
+
+Kao rezultat, tim je stekao vrijedna praktična iskustva u planiranju razvoja, rješavanju tehničkih problema i zajedničkom radu na većem softverskom projektu. Naučene lekcije doprinijele su stabilnijoj implementaciji sustava i boljoj organizaciji rada u kasnijim fazama projekta.
 
 
