@@ -8,5 +8,5 @@
 | 0.6  | Dodano postavljanje i upravljanje profilnom slikom korisnika                            | Tim projekta  | 03.01.2026  |
 | 0.7  | Implementirani javni profili instruktora i stranica za pretraživanje instruktora         | Tim projekta  | 15.01.2026  |
 | 0.8  | Proširen sustav termina i kalendara (pridruživanje terminima, dodatna pravila)           | Tim projekta  | 21.01.2026  |
-| 0.9  | Uveden i proširen kviz sustav                                                            | Tim projekta  | 21.01.2026  |
-| 1.0  | Implementiran sustav recenzija instruktora (ocjene i komentari nakon termina)            | Tim projekta  | 23.01.2026  |
+| 0.9  | Uveden i proširen kviz sustav, implementacija videopoziva                                                           | Tim projekta  | 21.01.2026  |
+| 1.0  | Implementiran sustav recenzija instruktora (ocjene i komentari nakon termina) i notifikacija (push e-mail)         | Tim projekta  | 23.01.2026  |
