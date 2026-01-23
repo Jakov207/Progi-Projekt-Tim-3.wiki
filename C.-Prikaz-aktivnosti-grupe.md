@@ -93,33 +93,36 @@ TO DO
 
 # Tablica aktivnosti
 
+# Tablica aktivnosti
+
 | Aktivnost                               | Jakov Mršić | Fran Kovačević | Stjepan Martinović | Mihael Grgurič | Jure Šestić | Ian Tomas |
-|----------------------------------------|:------:|:------:|:------:|:------:|:------:|:------:|
-| Upravljanje projektom                  |        |        |        |        |        |        |
-| Opis projektnog zadatka                |        |        |        |        |        |        |
-| Funkcionalni zahtjevi                  |        |        |        |        |        |        |
-| Opis pojedinih obrazaca                |        |        |        |        |        |        |
-| Dijagram obrazaca                      |        |        |        |        |        |        |
-| Sekvencijski dijagrami                 |        |        |        |        |        |        |
-| Opis ostalih zahtjeva                  |        |        |        |        |        |        |
-| Arhitektura i dizajn sustava           |        |        |        |        |        |        |
-| Baza podataka                          |        |        |        |        |        |        |
-| Dijagram razreda                       |        |        |        |        |        |        |
-| Dijagram stanja                        |        |        |        |        |        |        |
-| Dijagram aktivnosti                    |        |        |        |        |        |        |
-| Dijagram komponenti                   |        |        |        |        |        |        |
-| Korištene tehnologije i alati          |        |        |        |        |        |        |
-| Ispitivanje programskog rješenja       |        |        |        |        |        |        |
-| Dijagram razmještaja                   |        |        |        |        |        |        |
-| Upute za puštanje u pogon              |        |        |        |        |        |        |
-| Dnevnik sastajanja                     |        |        |        |        |        |        |
-| Zaključak i budući rad                 |        |        |        |        |        |        |
-| Popis literature                      |        |        |        |        |        |        |
-| Izrada aplikacije (backend)            |        |        |        |        |        |        |
-| Izrada aplikacije (frontend)           |        |        |        |        |        |        |
-| Izrada baze podataka                  |        |        |        |        |        |        |
-| Spajanje s bazom podataka              |        |        |        |        |        |        |
-| Izrada prezentacije                    |        |        |        |        |        |        |
+|----------------------------------------|:----------:|:--------------:|:------------------:|:--------------:|:-----------:|:---------:|
+| Upravljanje projektom                  | 15          |                |                    |                |             |           |
+| Opis projektnog zadatka                | 3          |                |                    |                |             |           |
+| Funkcionalni zahtjevi                  | 5          |                |                    |                |             |           |
+| Opis pojedinih obrazaca                | 4          |                |                    |                |             |           |
+| Dijagram obrazaca                      | 3          |                |                    |                |             |           |
+| Sekvencijski dijagrami                 | 4          |                |                    |                |             |           |
+| Opis ostalih zahtjeva                  | 3          |                |                    |                |             |           |
+| Arhitektura i dizajn sustava           | 5          |                |                    |                |             |           |
+| Baza podataka (opis)                   | 3          |                |                    |                |             |           |
+| Dijagram razreda                       | 4          |                |                    |                |             |           |
+| Dijagram stanja                        | 3          |                |                    |                |             |           |
+| Dijagram aktivnosti                    | 3          |                |                    |                |             |           |
+| Dijagram komponenti                    | 3          |                |                    |                |             |           |
+| Korištene tehnologije i alati          | 3          |                |                    |                |             |           |
+| Ispitivanje programskog rješenja       |            |                |                    |                |             |           |
+| Dijagram razmještaja                   | 3          |                |                    |                |             |           |
+| Upute za puštanje u pogon              | 5          |                |                    |                |             |           |
+| Dnevnik sastajanja                     | 2          |                |                    |                |             |           |
+| Zaključak i budući rad                 | 2          |                |                    |                |             |           |
+| Popis literature                       | 1          |                |                    |                |             |           |
+| Izrada aplikacije (backend)            |            |                |                    |                |             |           |
+| Izrada aplikacije (frontend)           |            |                |                    |                |             |           |
+| Izrada baze podataka                   |            |                |                    |                |             |           |
+| Spajanje s bazom podataka              |            |                |                    |                |             |           |
+| Izrada prezentacije                    | 2          |                |                    |                |             |           |
+
 
 # Dijagram pregleda promjena 
 
