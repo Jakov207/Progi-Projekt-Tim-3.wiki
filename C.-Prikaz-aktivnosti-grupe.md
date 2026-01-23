@@ -1,25 +1,6 @@
 TO DO 
 
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
 
 ### 1. sastanak
 *   **Datum:** 12. listopada 2025.
@@ -73,6 +54,42 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 *   **Teme sastanka:**
     > *   **Napravljen novi okvir praćenja napretka (Google Sheets)**
     > *   **Definirani striktni rokovi za predaju zadatka svakog pojeding člana**
+
+### 8. sastanak
+*   **Datum:** 10. siječnja 2026.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić, J. Šestić, I. Tomas
+*   **Teme sastanka:**
+    > *   **Povratak na projekt nakon zimske pauze**
+    > *   **Pregled dosad implementiranih funkcionalnosti**
+    > *   **Definiranje ciljeva za drugi ciklus projekta**
+    > *   **Dogovor oko prioriteta (termini, online nastava, notifikacije)**
+
+### 9. sastanak
+*   **Datum:** 24. siječnja 2026.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić, J. Šestić
+*   **Teme sastanka:**
+    > *   **Pregled napretka po zadacima drugog ciklusa**
+    > *   **Rješavanje problema u komunikaciji frontend–backend**
+    > *   **Dogovor oko strukture testiranja i pisanja testova**
+    > *   **Podjela zadataka za idući tjedan**
+
+### 10. sastanak
+*   **Datum:** 8. veljače 2026.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, M. Grgurić, J. Šestić, I. Tomas
+*   **Teme sastanka:**
+    > *   **Priprema aplikacije za produkcijski deployment**
+    > *   **Rasprava o infrastrukturi (AWS EC2, RDS, Nginx)**
+    > *   **Dogovor oko domene, HTTPS-a i notifikacija**
+    > *   **Usklađivanje dokumentacije s trenutnim stanjem implementacije**
+
+### 11. sastanak
+*   **Datum:** 18. veljače 2026.
+*   **Prisustvovali:** J. Mršić, F. Kovačević, S. Martinović, M. Grgurić
+*   **Teme sastanka:**
+    > *   **Završna provjera funkcionalnosti aplikacije**
+    > *   **Pregled rezultata testiranja**
+    > *   **Finalizacija dokumentacije projekta**
+    > *   **Dogovor oko završne predaje i prezentacije projekta**
 
 # Tablica aktivnosti
 
