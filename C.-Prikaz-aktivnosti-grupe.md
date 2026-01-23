@@ -111,7 +111,7 @@ TO DO
 | Dijagram aktivnosti                    | 3          |                |                    |                |             |           |
 | Dijagram komponenti                    | 3          |                |                    |                |             |           |
 | Korištene tehnologije i alati          | 3          |                |                    |                |             |           |
-| Ispitivanje programskog rješenja       |            |                |                    |                |             |           |
+| Ispitivanje programskog rješenja       |            |                |                    |                |             | 30        |
 | Dijagram razmještaja                   | 3          |                |                    |                |             |           |
 | Upute za puštanje u pogon              | 5          |                |                    |                |             |           |
 | Dnevnik sastajanja                     | 2          |                |                    |                |             |           |
