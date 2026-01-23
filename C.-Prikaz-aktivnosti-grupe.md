@@ -83,7 +83,7 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 
 # Tablica aktivnosti
 
-| Aktivnost                               | Jakov Mršić | Član 2 | Član 3 | Član 4 | Član 5 | Član 6 |
+| Aktivnost                               | Jakov Mršić | Fran Kovačević | Stjepan Martinović | Mihael Grgurič | Jure Šestić | Ian Tomas |
 |----------------------------------------|:------:|:------:|:------:|:------:|:------:|:------:|
 | Upravljanje projektom                  |        |        |        |        |        |        |
 | Opis projektnog zadatka                |        |        |        |        |        |        |
