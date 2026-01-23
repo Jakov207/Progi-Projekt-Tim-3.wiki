@@ -74,13 +74,6 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
     > *   **Napravljen novi okvir praćenja napretka (Google Sheets)**
     > *   **Definirani striktni rokovi za predaju zadatka svakog pojeding člana**
 
-
-# Plan rada
-> Tablični/Gantt/Kanban prikaz*
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
-
 # Tablica aktivnosti
 
 | Aktivnost                               | Jakov Mršić | Fran Kovačević | Stjepan Martinović | Mihael Grgurič | Jure Šestić | Ian Tomas |
