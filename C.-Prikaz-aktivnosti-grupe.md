@@ -97,14 +97,14 @@ TO DO
 
 | Aktivnost                               | Jakov Mršić | Fran Kovačević | Stjepan Martinović | Mihael Grgurič | Jure Šestić | Ian Tomas |
 |----------------------------------------|:----------:|:--------------:|:------------------:|:--------------:|:-----------:|:---------:|
-| Upravljanje projektom                  | 15          | 1              |                    |                |             |           |
+| Upravljanje projektom                  | 15          | 1              |                    |                | 2          |           |
 | Opis projektnog zadatka                | 3          |                |                    |                |             |           |
 | Funkcionalni zahtjevi                  | 5          |                |                    |                |             |           |
 | Opis pojedinih obrazaca                | 4          |                |                    |                |             |           |
 | Dijagram obrazaca                      | 3          |                |                    |                |             |           |
 | Sekvencijski dijagrami                 | 4          |                |                    |                |             |           |
 | Opis ostalih zahtjeva                  | 3          |                |                    |                |             |           |
-| Arhitektura i dizajn sustava           | 5          | 2              |                    |                |             |           |
+| Arhitektura i dizajn sustava           | 5          | 2              |                    |                |   2         |           |
 | Baza podataka (opis)                   | 3          | 1              |                    |                |             |           |
 | Dijagram razreda                       | 4          |                |                    |                |             |           |
 | Dijagram stanja                        | 3          |                |                    |                |             |           |
@@ -113,14 +113,15 @@ TO DO
 | Korištene tehnologije i alati          | 3          | 3              |                    |                |             |           |
 | Ispitivanje programskog rješenja       |            |                |                    |                |             | 30        |
 | Dijagram razmještaja                   | 3          |                |                    |                |             |           |
-| Upute za puštanje u pogon              | 5          |                |                    |                |             |           |
+| Upute za puštanje u pogon              | 5          |                |                    |                |   1         |           |
 | Dnevnik sastajanja                     | 2          |                |                    |                |             |           |
 | Zaključak i budući rad                 | 2          |                |                    |                |             |           |
 | Popis literature                       | 1          |                |                    |                |             |           |
-| Izrada aplikacije (backend)            |            | 40             |                    |                |             |           |
-| Izrada aplikacije (frontend)           |            | 25             |                    |                |             |           |
+| Izrada aplikacije (backend)            |            | 40             |                    |                |  25         |           |
+| Izrada aplikacije (frontend)           |            | 25             |                    |                |  30         |           |
+| Deployment (CI/CD)                     |            |                |                    |                |  10         |           |
 | Izrada baze podataka                   |            | 1              |                    |                |             |           |
-| Spajanje s bazom podataka              |            | 5              |                    |                |             |           |
+| Spajanje s bazom podataka              |            | 5              |                    |                |  4          |           |
 | Izrada prezentacije                    | 2          |                |                    |                |             |           |
 
 
