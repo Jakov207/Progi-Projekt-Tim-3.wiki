@@ -8,6 +8,6 @@ Dobrodošli na Wiki stranicu našeg projekta za kolegij Programsko inženjerstvo
 # Platforma za Online Instrukcije
 #### Tim: <TG16.3>
 
-#### Ime tima
+#### Ime tima: 404 Not Found
 
 #### Nastavnik: Vlado Sruk
